@@ -1,0 +1,19 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Контакти</title><link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<div id="site-header"></div>
+<main class="main container">
+  <article class="card" style="padding:16px">
+    <h1>Зв'язатися з нами</h1>
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="card form-card">
+      <input type="hidden" name="form-name" value="contact">
+      <p style="display:none"><label>Не заповнюйте<input name="bot-field"></label></p>
+      <label>Ім'я <input name="name" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>Повідомлення <textarea name="message" rows="4" required></textarea></label>
+      <button class="btn" type="submit">Надіслати</button>
+    </form>
+    <p style="color:#9aa7bd">Форма обробляється Netlify Forms (безкоштовно). Після деплою надсилання запрацює автоматично.</p>
+  </article>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/main.js"></script>
+</body></html>

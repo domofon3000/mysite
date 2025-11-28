@@ -1,0 +1,6 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Архітектура CMS</title><link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<div id="site-header"></div>
+<main class="main container"><article class="card" style="padding:16px"><h1>Архітектура</h1><p>Складові: база даних, бекенд API, панель адміністратора, шар представлення (UI). Дані зберігаються у БД, до якої звертається бекенд; редактори працюють через Admin UI; публічний сайт/додаток отримує контент або сервером (SSR), або напряму через API (headless).</p><p>Інтеграції включають CDN для медіа, черги для обробки завдань (імпорт/експорт), вебхуки для синхронізації зі сторонніми сервісами (платіжні системи, аналітика). На рівні деплою важливі: масштабування бекенда, кешування (edge, reverse proxy), резервні копії БД, моніторинг продуктивності та безпеки.</p><svg width="100%" height="120" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="100%" height="120" rx="12" fill="#121827" stroke="rgba(255,255,255,.12)"/><text x="20" y="50" fill="#9aa7bd">[ БД ] ⇄ [ API ] ⇄ [ Admin UI ] ⇄ [ Frontend ]</text></svg></article></main>
+<div id="site-footer"></div>
+<script src="assets/js/main.js"></script>
+</body></html>

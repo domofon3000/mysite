@@ -1,0 +1,20 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Чат</title><link rel="stylesheet" href="assets/css/styles.css"></head><body>
+<div id="site-header"></div>
+<main class="main container page-grid">
+  <article class="card" style="padding:16px">
+    <h1>Чат</h1>
+    <form id="chat-form" class="card form-card">
+      <label>Нік <input name="user" placeholder="Ваш нік"></label>
+      <label>Повідомлення <input name="text" placeholder="Напишіть щось" required></label>
+      <button class="btn" type="submit">Надіслати</button>
+    </form>
+    <div id="chat-list" style="margin-top:14px"></div>
+  </article>
+  <aside class="sidebar">
+    <div class="card widget"><div class="badge">Інфо</div><p>Локальний чат (на цьому пристрої). Для реального часу між пристроями можна підключити Firebase.</p></div>
+  </aside>
+</main>
+<div id="site-footer"></div>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/chat.js"></script>
+</body></html>
